@@ -161,17 +161,27 @@
     libinput
     gparted
 
+    wl-mirror
+    jq
+    fluidsynth
+
     kdePackages.plasma-workspace
     kdePackages.kservice
     kdePackages.kio
     kdePackages.qtsvg
     kdePackages.dolphin
 
-    pkgsRocm.blender
+    blender
   ];
 
   # For Zed LSPs to work we enable this:
-  programs.nix-ld.enable = true;
+  programs.nix-ld = {
+    enable = true;
+
+    libraries = with pkgs; [
+      bzip2
+    ];
+  };
 
   # Fix for Laptop, shouldn't be necessary
   # environment.variables = {

@@ -29,6 +29,9 @@
     opencl.enable = true;
   };
 
+  # Globally enable ROCm. Hope that the cache has the binaries :)
+  nixpkgs.config.rocmSupport = true;
+
   # Maybe fixes eep mode for real this time??
   systemd.services.systemd-suspend.environment = {
     SYSTEMD_SLEEP_FREEZE_USER_SESSIONS = "false";
