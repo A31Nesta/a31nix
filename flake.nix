@@ -122,8 +122,6 @@
             ./programs/keyboard.nix
             # OpenRGB
             ./programs/openrgb.nix
-            # Maybe it's actually stable in NixOS
-            ./programs/hyprland.nix
             # Embedded development
             ./programs/embedded.nix
             # Slop Generator
@@ -137,9 +135,6 @@
             # Solaar configuration
             inputs.solaar.nixosModules.default
             ./programs/solaar.nix
-
-            # I2P :)
-            ./programs/i2p.nix
           ];
         };
         # Laptop configuration, same same but different config
@@ -149,7 +144,6 @@
             ./computers/a31rye-config.nix
             ./programs/gaming.nix
             ./programs/keyboard.nix
-            ./programs/hyprland.nix
             ./programs/embedded.nix
           ];
         };
