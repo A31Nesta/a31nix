@@ -21,6 +21,7 @@
     lutris
     bottles
     heroic
+    eden
     # Minecraft
     prismlauncher
   ];
