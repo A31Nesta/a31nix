@@ -5,5 +5,6 @@
     fluffychat
     element-desktop
     telegram-desktop
+    thunderbird
   ];
 }
