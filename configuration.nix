@@ -173,6 +173,9 @@
     kdePackages.dolphin
 
     blender
+
+    qemu
+    quickemu
   ];
 
   # For Zed LSPs to work we enable this:
