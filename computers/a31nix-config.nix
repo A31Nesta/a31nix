@@ -41,6 +41,26 @@
     ntfs3g
   ];
 
+  # Static IP for A31Nix
+  networking = {
+    interfaces.eno1 = {
+      ipv4.addresses = [
+        {
+          # 1735 - 1105 = 630
+          # 630 -> 63
+          address = "192.168.1.63";
+          prefixLength = 24;
+        }
+      ];
+    };
+    defaultGateway = "192.168.1.1";
+    nameservers = [
+      "1.1.1.1"
+      "8.8.8.8"
+    ];
+    useDHCP = false;
+  };
+
   # State Version
   # -------------
   # This value determines the NixOS release from which the default
