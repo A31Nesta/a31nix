@@ -35,12 +35,6 @@
     # dolphin-overlay.url = "github:rumboon/dolphin-overlay";
     dolphin-overlay.url = "github:MattiDragon/dolphin-overlay"; # TODO: Remove this once the PR gets merged (https://github.com/rumboon/dolphin-overlay/pull/5)
 
-    # Solaar, for Logitech mice (swapping DPI and Middle Click buttons to make middle click last longer)
-    solaar = {
-      url = "https://flakehub.com/f/Svenum/Solaar-Flake/*.tar.gz";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # llama-cpp = {
     #   url = "github:danielhanchen/llama.cpp";
     #   inputs.nixpkgs.follows = "nixpkgs";
@@ -133,7 +127,6 @@
             ./programs/imploding.nix
 
             # Solaar configuration
-            inputs.solaar.nixosModules.default
             ./programs/solaar.nix
           ];
         };

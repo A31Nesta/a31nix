@@ -47,7 +47,11 @@
   fileSystems."/mnt/HDDNTFS" = {
     device = "/dev/disk/by-label/Seagate";
     fsType = "ntfs-3g";
-    options = [ "nofail" ];
+    options = [
+      "nofail"
+      "uid=1000"
+      "gid=100"
+    ];
   };
 
   swapDevices = [ ];
