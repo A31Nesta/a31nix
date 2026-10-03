@@ -138,6 +138,7 @@
             ./programs/gaming.nix
             ./programs/keyboard.nix
             ./programs/embedded.nix
+            ./programs/solaar.nix
           ];
         };
       };
