@@ -6,5 +6,6 @@
     element-desktop
     telegram-desktop
     thunderbird
+    webcord
   ];
 }
