@@ -174,6 +174,8 @@
 
     blender
 
+    ddcutil
+
     qemu
     quickemu
   ];
