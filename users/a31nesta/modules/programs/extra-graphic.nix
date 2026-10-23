@@ -7,5 +7,7 @@
     affine
     feishin
     obsidian
+
+    kdePackages.okular
   ];
 }
