@@ -127,6 +127,8 @@
   # Install other programs
   programs.firefox.enable = true;
 
+  virtualisation.vmware.host.enable = true;
+
   # Fonts
   fonts.packages = with pkgs; [
     noto-fonts
