@@ -9,5 +9,6 @@
     obsidian
 
     kdePackages.okular
+    onlyoffice-desktopeditors
   ];
 }
