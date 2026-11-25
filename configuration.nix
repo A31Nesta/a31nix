@@ -128,7 +128,8 @@
   # Install other programs
   programs.firefox.enable = true;
 
-  virtualisation.vmware.host.enable = true;
+  # TODO: Re-add later when regression is fixed
+  # virtualisation.vmware.host.enable = true;
 
   # Fonts
   fonts.packages = with pkgs; [
