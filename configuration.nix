@@ -122,6 +122,7 @@
       "dialout"
       "kvm"
       "video"
+      "render"
     ];
   };
 
