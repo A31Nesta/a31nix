@@ -35,10 +35,10 @@
     # dolphin-overlay.url = "github:rumboon/dolphin-overlay";
     dolphin-overlay.url = "github:MattiDragon/dolphin-overlay"; # TODO: Remove this once the PR gets merged (https://github.com/rumboon/dolphin-overlay/pull/5)
 
-    # llama-cpp = {
-    #   url = "github:danielhanchen/llama.cpp";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
+    llama-cpp = {
+      url = "github:ggerganov/llama.cpp";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

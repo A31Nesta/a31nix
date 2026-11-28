@@ -4,7 +4,7 @@
   environment.shellAliases = {
     nrs = "nixos-rebuild switch --flake ~/.dotfiles/a31nix/ --sudo";
     nrt = "nixos-rebuild test --flake ~/.dotfiles/a31nix/ --sudo";
-    nfu = "nix flake update --flake ~/.dotfiles/a31nix/ --sudo";
+    nfu = "nix flake update --flake ~/.dotfiles/a31nix/";
   };
 
   # Fihh config
