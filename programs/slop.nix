@@ -5,12 +5,12 @@
     inputs.llama-cpp.packages.${pkgs.stdenv.hostPlatform.system}.rocm
   ];
 
-  # services.open-webui = {
-  #   enable = true;
-  #   port = 8080;
-  #   environment = {
-  #     OPENAI_API_BASE_URL = "http://127.0.0.1:8090/v1";
-  #     WEBUI_AUTH = "True";
-  #   };
-  # };
+  services.open-webui = {
+    enable = true;
+    port = 8080;
+    environment = {
+      OPENAI_API_BASE_URL = "http://127.0.0.1:8090/v1";
+      WEBUI_AUTH = "True";
+    };
+  };
 }
