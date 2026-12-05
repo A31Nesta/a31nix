@@ -30,7 +30,7 @@
   };
 
   # Globally enable ROCm. Hope that the cache has the binaries :)
-  nixpkgs.config.rocmSupport = true;
+  # nixpkgs.config.rocmSupport = true;
 
   # Maybe fixes eep mode for real this time??
   systemd.services.systemd-suspend.environment = {
