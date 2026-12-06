@@ -39,6 +39,11 @@
       url = "github:ggerganov/llama.cpp";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    rusting-strata = {
+      url = "github:a31nesta/rusting-strata-rocm-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

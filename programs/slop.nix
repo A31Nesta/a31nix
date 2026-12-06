@@ -3,6 +3,7 @@
     pkgs.lmstudio
     # pkgs.llama-cpp-rocm
     inputs.llama-cpp.packages.${pkgs.stdenv.hostPlatform.system}.rocm
+    inputs.rusting-strata.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   services.open-webui = {

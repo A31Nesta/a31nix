@@ -575,7 +575,45 @@
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
         "quickshell": "quickshell",
+        "rusting-strata": "rusting-strata",
         "zen-browser": "zen-browser"
+      }
+    },
+    "rusting-strata": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rustingstrata-src": "rustingstrata-src"
+      },
+      "locked": {
+        "lastModified": 1796555264,
+        "narHash": "sha256-uUuEgEUCN+KgK+pChS5IwtQL9Ptq5ZaocaJgWoV1P2A=",
+        "owner": "a31nesta",
+        "repo": "rusting-strata-rocm-flake",
+        "rev": "af795e076a2605da3caac641d74623c1cc764d63",
+        "type": "github"
+      },
+      "original": {
+        "owner": "a31nesta",
+        "repo": "rusting-strata-rocm-flake",
+        "type": "github"
+      }
+    },
+    "rustingstrata-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796546575,
+        "narHash": "sha256-BPLLKHijrQRUHdB9Mdp+byRO0W6GwaTrFax89JkE3as=",
+        "owner": "RustingStudio",
+        "repo": "RustingStrata",
+        "rev": "293659663e2f0e16c4bcf7a9bba026ad1f08295e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RustingStudio",
+        "repo": "RustingStrata",
+        "type": "github"
       }
     },
     "systems": {
