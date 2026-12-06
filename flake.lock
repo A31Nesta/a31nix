@@ -587,11 +587,11 @@
         "rustingstrata-src": "rustingstrata-src"
       },
       "locked": {
-        "lastModified": 1796555264,
-        "narHash": "sha256-uUuEgEUCN+KgK+pChS5IwtQL9Ptq5ZaocaJgWoV1P2A=",
+        "lastModified": 1796588178,
+        "narHash": "sha256-cBzTye4mWIOCX1K3ydGb1EqG1ZK69+rWoKWrF5C0Ecs=",
         "owner": "a31nesta",
         "repo": "rusting-strata-rocm-flake",
-        "rev": "af795e076a2605da3caac641d74623c1cc764d63",
+        "rev": "8c96e5046902f2192cc23c5ada99a4c50f48c66e",
         "type": "github"
       },
       "original": {
@@ -603,11 +603,11 @@
     "rustingstrata-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796546575,
-        "narHash": "sha256-BPLLKHijrQRUHdB9Mdp+byRO0W6GwaTrFax89JkE3as=",
+        "lastModified": 1796574383,
+        "narHash": "sha256-xmRpLdK9JNCK+hnzZQ0N92I8xQb4+AvGedypUBZgZzQ=",
         "owner": "RustingStudio",
         "repo": "RustingStrata",
-        "rev": "293659663e2f0e16c4bcf7a9bba026ad1f08295e",
+        "rev": "f7375279ed0f18e6f866427190a565f7d7e463a0",
         "type": "github"
       },
       "original": {
