@@ -14,4 +14,8 @@
       WEBUI_AUTH = "True";
     };
   };
+
+  networking.firewall.allowedTCPPorts = [
+    8090 # For sloppy slop
+  ];
 }
