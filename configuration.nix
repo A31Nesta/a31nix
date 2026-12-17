@@ -146,6 +146,11 @@
     "nix-command"
     "flakes"
   ];
+  nix.settings.trusted-users = [
+    "root"
+    "a31nesta"
+  ];
+
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
@@ -206,6 +211,19 @@
   #   enable = true;
   #   enableSSHSupport = true;
   # };
+
+  programs.ssh.extraConfig = ''
+    Host eu.nixbuild.net
+    ServerAliveInterval 60
+    IdentityFile /home/a31nesta/.ssh/nixbuild
+  '';
+
+  programs.ssh.knownHosts = {
+    nixbuild = {
+      hostNames = [ "eu.nixbuild.net" ];
+      publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPIQCZc54poJ8vqawd8TraNryQeJnvH1eLpIDgbiqymM";
+    };
+  };
 
   # List services that you want to enable:
   services.flatpak.enable = true;
