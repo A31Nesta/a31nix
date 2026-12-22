@@ -242,6 +242,15 @@
     22
     3000
     5173
+
+    # For things in general:
+    2840
+    8090
+    8091
+    8092
+    8093
+    8094
+    8095
   ];
   networking.firewall.allowedUDPPorts = [ 10137 ];
   # Or disable the firewall altogether.

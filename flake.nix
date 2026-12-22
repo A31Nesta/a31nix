@@ -44,6 +44,10 @@
       url = "github:a31nesta/rusting-strata-rocm-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    radiance = {
+      url = "github:a31nesta/radiance-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

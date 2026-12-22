@@ -566,6 +566,44 @@
         "type": "github"
       }
     },
+    "radiance": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "radiance-src": "radiance-src"
+      },
+      "locked": {
+        "lastModified": 1797895822,
+        "narHash": "sha256-/KdhNcP1K19LR1sDBzCP3Wbstf2QrzsYKUo/8X3Aefw=",
+        "owner": "a31nesta",
+        "repo": "radiance-flake",
+        "rev": "ddc3f9eafdaffe66a6661739d3f9b15577ee460e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "a31nesta",
+        "repo": "radiance-flake",
+        "type": "github"
+      }
+    },
+    "radiance-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797882337,
+        "narHash": "sha256-cYGYV+fm3Y8ZsiPYvXiYhdf9ru4shUJwfwpiM9eNshw=",
+        "ref": "main",
+        "rev": "45bdf760b6269c60f172a84ff5cad84107717569",
+        "revCount": 1332,
+        "type": "git",
+        "url": "https://codeberg.org/StillDeadcode/radiance.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "https://codeberg.org/StillDeadcode/radiance.git"
+      }
+    },
     "root": {
       "inputs": {
         "dolphin-overlay": "dolphin-overlay",
@@ -575,6 +613,7 @@
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
         "quickshell": "quickshell",
+        "radiance": "radiance",
         "rusting-strata": "rusting-strata",
         "zen-browser": "zen-browser"
       }
