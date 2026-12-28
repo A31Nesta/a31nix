@@ -69,14 +69,25 @@
         # Dolphin Overlay
         { nixpkgs.overlays = [ inputs.dolphin-overlay.overlays.default ]; }
 
-        # OVERLAY TO MAKE LDAP WORK, REMOVE LATER!
+        # Temporary: flit-core 4 migration broke hid-parser (needed by solaar).
+        # Remove once nixpkgs is newer than 08188e7 (2026-12-26). Upstream fix: #607160
         {
           nixpkgs.overlays = [
-            (_: prev: {
-              openldap = prev.openldap.overrideAttrs {
-                doCheck = !prev.stdenv.hostPlatform.isi686;
-              };
-            })
+            (final: prev:
+              let
+                relaxHidParser = py: py.overrideScope (self: super: {
+                  hid-parser = super.hid-parser.overridePythonAttrs (old: {
+                    postPatch = (old.postPatch or "") + ''
+                      sed -i '/flit_core/s/<4/<5/' pyproject.toml
+                    '';
+                  });
+                });
+              in
+              {
+                python3Packages = relaxHidParser prev.python3Packages;
+                python314Packages = relaxHidParser prev.python314Packages;
+              }
+            )
           ];
         }
       ];

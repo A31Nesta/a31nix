@@ -4,7 +4,7 @@
   home.packages = with pkgs; [
     vlc
     bitwarden-desktop
-    affine
+    # affine
     feishin
     obsidian
 

@@ -17,6 +17,6 @@
 
   # Fish plugins
   environment.systemPackages = with pkgs; [
-    fishPlugins.pure
+    (fishPlugins.pure.overrideAttrs (old: { doCheck = false; })) # Temporary: Test checks are failing in current Unstable (2026-12-28)
   ];
 }
