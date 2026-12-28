@@ -13,7 +13,26 @@
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  # linuxPackages_latest (kernel 7.4), extended with the vmware modules
+  # workaround described at virtualisation.vmware.host below. This option
+  # can only be defined once per config, so the override lives here.
+  boot.kernelPackages = pkgs.linuxPackages_latest.extend (
+    final: prev: {
+      vmware = prev.vmware.overrideAttrs (
+        old: {
+          postInstall =
+            (old.postInstall or "")
+            + ''
+              find "$out/lib/modules" -type f -name '*.ko*' ! -name '*.cer' | while read -r mod; do
+                base="''${mod%.xz}"
+                base="''${base%.zst}"
+                touch "$base.cer"
+              done
+            '';
+        }
+      );
+    }
+  );
 
   powerManagement.enable = true;
 
@@ -129,8 +148,12 @@
   # Install other programs
   programs.firefox.enable = true;
 
-  # TODO: Re-add later when regression is fixed
-  # virtualisation.vmware.host.enable = true;
+  # The vmmon/vmnet modules built here need the .ko.cer workaround in the
+  # boot.kernelPackages override at the top of this file: NixOS 26.11+
+  # aggregates per-module signature certificates and the vmware modules
+  # package ships none (NixOS/nixpkgs#575192, vmware-specific #599366,
+  # unfixed upstream). Remove the override once nixpkgs fixes it.
+  virtualisation.vmware.host.enable = true;
 
   # Fonts
   fonts.packages = with pkgs; [
