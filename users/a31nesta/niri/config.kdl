@@ -6,6 +6,7 @@
 // USE IGPU
 debug {
     render-drm-device "/dev/dri/by-path/pci-0000:0e:00.0-render"
+    ignore-drm-device "/dev/dri/by-path/pci-0000:03:00.0-render"
 }
 
 // Input device configuration.

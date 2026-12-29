@@ -32,6 +32,17 @@
   # Globally enable ROCm. Hope that the cache has the binaries :)
   # nixpkgs.config.rocmSupport = true;
 
+  # Virt Manager with passthrough (only in A31Nix because it has 2 GPUs)
+  virtualisation.libvirtd = {
+      enable = true;
+      qemu = {
+        package = pkgs.qemu_kvm;
+        swtpm.enable = true;   # emulated TPM (Win11)
+      };
+    };
+    programs.virt-manager.enable = true;
+    users.users.a31nesta.extraGroups = [ "libvirtd" ];
+
   # Maybe fixes eep mode for real this time??
   systemd.services.systemd-suspend.environment = {
     SYSTEMD_SLEEP_FREEZE_USER_SESSIONS = "false";

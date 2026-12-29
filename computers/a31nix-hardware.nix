@@ -21,7 +21,8 @@
     "sd_mod"
   ];
   boot.initrd.kernelModules = [ "amdgpu" ];
-  boot.kernelModules = [ "kvm-amd" ];
+  boot.kernelModules = [ "vfio_pci" "vfio" "vfio_iommu_type1" "kvm-amd" ];
+  boot.kernelParams = [ "amd_iommu=on" "iommu=pt" ];
   boot.extraModulePackages = [ ];
   boot.supportedFilesystems = [ "ntfs" ];
 
