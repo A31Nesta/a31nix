@@ -8,6 +8,7 @@
     ../modules/programs/development.nix
     ../modules/programs/communications.nix
     ../modules/programs/artistic.nix
+    ../modules/programs/agents.nix
 
     # Configure Git for this user
     ../modules/git.nix

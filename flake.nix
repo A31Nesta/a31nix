@@ -48,6 +48,11 @@
       url = "github:a31nesta/radiance-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    hermes-agent = {
+      # Temporary: The actual URL is: "github:NousResearch/hermes-agent"
+      url = "github:lassulus/hermes-agent/fix/nix-patchelf-version";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -111,6 +116,9 @@
                 {
                   home-manager.useGlobalPkgs = true;
                   home-manager.useUserPackages = true;
+                  home-manager.extraSpecialArgs = {
+                    inherit inputs;
+                  };
                   home-manager.users.a31nesta = ./users/a31nesta/${hostname}-home.nix;
                 }
               ]
